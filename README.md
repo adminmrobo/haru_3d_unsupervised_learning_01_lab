@@ -54,12 +54,12 @@ index.html                   완성 페이지
 data/unsupervised_run.json   실험 기록 (시드 11, 두 번 실행해 같은 파일)
 data/haru_lines.json         대사 · data/haru_exp.json 표정 키 · data/comic.json 만화 4장
 data/sprites.json            캐릭터 팩 얼굴 (WebP data URI)
-images/cover.webp · thumb_ep09.webp   표지 · 홈 썸네일 (지금은 캐릭터 팩 + 실험 점구름으로 만든 임시판)
-images/comic/                만화 4장 자리 (c1_wind · c2_blank · c3_newcol · c4_gray .webp, 16:9)
+images/cover.webp · thumb_ep09.webp   표지 · 홈 썸네일 (Genspark 16비트 픽셀아트, 960×540)
+images/comic/                만화 4장 (c1_wind · c2_blank · c3_newcol · c4_gray .webp, 960×540, Genspark)
 tools/experiment.py          실험 재현
 tools/sprites.py             캐릭터 팩 → sprites.json (../fruitfly-lab-expressions 필요)
 tools/write_lines.py         대사 원본 + 점검(길이 · 숫자 둘 이하 · 금지 표현)
-tools/scenes.js · comic.js · end.js · page_template.html · build_page.py · cover.py(임시 표지)
+tools/scenes.js · comic.js · end.js · page_template.html · build_page.py · cover.py(그림이 없을 때 쓰던 임시 표지)
 docs/genspark_prompts.md     표지 · 만화 4장 · 썸네일 이미지 프롬프트 (16비트 RPG 픽셀아트)
 ```
 
