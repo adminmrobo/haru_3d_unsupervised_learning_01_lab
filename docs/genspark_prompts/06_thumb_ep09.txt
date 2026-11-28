@@ -1,0 +1,9 @@
+Square-ish thumbnail composition, 16:9. Big and simple: on a white grid floor, a gray pixel dot cloud on the left morphs into three bold colored clumps on the right (red-orange round clump, golden crescent band, blue round clump). HARU's upper body in the lower left corner, pointing and smiling. A single paper price tag flies away in the top right corner. Strong contrast, readable at small size.
+
+16-bit SNES-era RPG pixel art, crisp hard pixel edges, limited palette, clean dark outlines, soft dithering, no anti-aliasing blur, no text, no letters, no numbers, no logos, no watermark. 16:9.
+Characters (keep exactly):
+- HARU: young woman lab assistant, long straight pink hair with navy-blue streaks, two hair buns on top, one ahoge strand, big blue eyes, lavender hoodie under a white lab coat.
+- FRUIT FLY RESEARCHER: anthropomorphic fruit fly, big red compound eyes, blue-and-gold helmet, two pink and blue curly antenna cables, translucent wings, black body in a white lab coat.
+- JUPANBOT: boxy beige retro robot, CRT monitor head with a green screen showing a simple pixel face, short thin antenna with a small dark-brown tip, gray segmented arms, tank treads, holding a wooden abacus.
+- X1, X2, X3 (mystery newcomers, pure black silhouettes, only white curved smiling eyes and pink blush visible):
+  X1 = girl with a long ponytail and a pink ribbon bow; X2 = person with a beret and teal round glasses; X3 = small hooded cloak with cat ears and two gold pom-pom drawstrings.
